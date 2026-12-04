@@ -5,4 +5,5 @@ if [ -n "$SUDO_USER" ] || [ -n "$SUDO_UID" ]; then
     exit 1
 fi
 
-whoami && pulseaudio --start && sleep 1 && XDG_RUNTIME_DIR=/run/user/$(id -u) ~/robot-code/ugv_server/ugv-env/bin/python ~/robot-code/ugv_server/app.py
+#whoami && pulseaudio --start && sleep 1 && XDG_RUNTIME_DIR=/run/user/$(id -u) ~/robot-code/ugv_server/ugv-env/bin/python ~/robot-code/ugv_server/app.py
+whoami && pulseaudio --start && sleep 1 && XDG_RUNTIME_DIR=/run/user/$(id -u) ~/code-robot/.ugv_env/bin/python  ~/code-robot/ugv_server/app.py

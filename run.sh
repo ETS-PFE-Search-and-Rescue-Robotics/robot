@@ -7,4 +7,5 @@ sudo killall -9 python
 #ros2 launch ugv_bringup bringup_lidar.launch.py &
 
 echo "|---- Launching Jetson's main program ----|"
-XDG_RUNTIME_DIR=/run/user/$(id -u) ~/code-robot/.ugv_env/bin/python ~/code-robot/app.py
+#XDG_RUNTIME_DIR=/run/user/$(id -u) ~/code-robot/.ugv_env/bin/python ~/code-robot/app.py
+XDG_RUNTIME_DIR=/run/user/$(id -u) ~/code-robot/.ugv_env/bin/python ~/code-robot/ugv_server/app.py
